@@ -1,0 +1,5 @@
+- [Wiki Home / Wiki ホーム](Home)
+  - [日本語](ja)
+  - [English](en)
+- [Download / ダウンロード]https://github.com/Sagashi-Mart/BlitZlog/releases/latest)
+- [Issues / 問題報告](https://github.com/Sagashi-Mart/BlitZlog/issues)
