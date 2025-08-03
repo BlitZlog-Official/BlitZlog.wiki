@@ -4,14 +4,14 @@ BlitZlog Wikiへようこそ。<br>
 ぜひ、ご覧ください！<br>
 
 **ユーザードキュメント**
-* [インストール ガイド](ja/Install)
-* [よくある質問](ja/Question)
+* [インストール ガイド](ja-Install)
+* [よくある質問](ja-Question)
 
 **開発者ドキュメント**
-* [モジュール ガイド](ja/dev/Module)
-* [テーマ ガイド](ja/dev/Theme)
-* [ブロックプラグイン ガイド](ja/dev/Block-Plugin)
+* [モジュール ガイド](ja-dev-Module)
+* [テーマ ガイド](ja-dev-Theme)
+* [ブロックプラグイン ガイド](ja-dev-Block-Plugin)
 
 **その他**
-[計画](ja/Planning)
-[バージョン](ja/Version)
+[計画](ja-Planning)
+[バージョン](ja-Version)
