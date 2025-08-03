@@ -1,1 +1,1 @@
-(c) Copyright 2025 yu-.
+© Copyright 2025 yu-.
