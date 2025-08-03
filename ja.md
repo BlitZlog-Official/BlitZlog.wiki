@@ -13,5 +13,5 @@ BlitZlog Wikiへようこそ。<br>
 * [ブロックプラグイン ガイド](ja-dev-Block-Plugin)
 
 **その他**
-[計画](ja-Planning)
-[バージョン](ja-Version)
+* [計画](ja-Planning)
+* [バージョン](ja-Version)
